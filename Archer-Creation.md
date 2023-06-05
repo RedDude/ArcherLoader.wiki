@@ -2,10 +2,10 @@ So you want to create a custom archer
 
 Select what you want to know more:
 
-## Key Features
+## Topics
 
 * Archers types and skins
-* SFX and Victory songs - customs archers can have their special voice and song
+* [SFX and Victory songs](https://github.com/RedDude/ArcherLoader/wiki/Custom-SFX-and-Victory-song) - customs archers can have their special voice and song
 * Skins - Press up and down for more skins for a specific archer
 * Hair - White hair no more
 * Taunts - Variant or Global enabled, V key on Right stick down
