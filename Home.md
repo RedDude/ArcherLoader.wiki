@@ -4,7 +4,7 @@ Select what you want to know more:
 
 ## Topics
 
-* Archers types and skins
+* Archers types, spriteData, atlas...
 * [SFX and Victory songs](https://github.com/RedDude/ArcherLoader/wiki/Custom-SFX-and-Victory-song) - customs archers can have their special voice and song
 * [Skins](https://github.com/RedDude/ArcherLoader/wiki/Skins) - Press up and down for more skins for a specific archer
 * [Hair](https://github.com/RedDude/ArcherLoader/wiki/Hair) - White hair no more
