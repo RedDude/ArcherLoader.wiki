@@ -1,5 +1,3 @@
-# Wings
-
 This mod support custom Wings for both base archers and custom Archers
 
 A Sample of a Wings spriteData.xml:
