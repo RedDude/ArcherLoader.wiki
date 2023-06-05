@@ -40,7 +40,6 @@ Just put the Ghost Folder on a "CustomArchers" folder from your preference
 To create a Ghost to the a base archer is recommended to use GhostTemplate as reference.
 You will need a 'atlas.png','atlas.xml' and a 'spriteData.xml'. You don't need an archerData.xml.
 
-
 ## For customs
 
 Just add the sprites atlas on your custom "atlas.xml' and the sprite data in the spriteData.xml
@@ -52,5 +51,10 @@ Then add a `<Ghost>` in the *archerData.xml* of your custom with the spriteData 
 ie in the sample above `<Ghost>template/ghost</Ghost>`. *Don't add as a child of `<Sprite>`, <Ghost> should be outside, Like `<Corpse>` and all the others base elements.
 
 <GhostColor> is also supported and should be a hex color (without the #)
+
+## FAQ
+
+* Can I have a ghost of any size?
+*NO*, currently Archer Loader only support ghosts with dimensions and animations the from base ghost 
 
 [GhostTemplate.zip](https://github.com/RedDude/ArcherLoader/files/11655252/GhostTemplate.zip)
