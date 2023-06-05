@@ -1,3 +1,17 @@
+## How can I quickly iterate my custom?
+In the mod settings you can enable "Quick start" and select the custom character index the list to auto start quick.
+
+Also the commands using the 
+the developer console in game (opening it pressing ' )
+
+SetTeams [red/blue/neutral], to set the team and refresh
+SetHat '1/2/3' to set hat and head
+
+you also can enable:
+Drop Hat, on Right stick to the Right while Idle (Or L key)
+Kill yourself, on Right stick to the Left while Aim an arrow (Or K key)
+
+
 ## * Do I need a short portrait for the 8 player version?
 No, the mod will crop the image automatically.
 Still, the support two elements on Archer Data to handle the 8 player version:
