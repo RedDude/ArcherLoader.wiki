@@ -41,7 +41,7 @@ To create a Ghost to the a base archer is recommended to use GhostTemplate as re
 You will need a 'atlas.png','atlas.xml' and a 'spriteData.xml'. You don't need an archerData.xml.
 
 
-# For customs
+## For customs
 
 Just add the sprites atlas on your custom "atlas.xml' and the sprite data in the spriteData.xml
 
