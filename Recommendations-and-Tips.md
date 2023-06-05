@@ -2,9 +2,9 @@
 No, the mod will crop the image automatically.
 Still, the support two elements on Archer Data to handle the 8 player version:
 
-EightPlayersNotJoinedPortraitTopOffset : add a top offset to crop the portrait to allow you to select the part what you want to see (like CYAN butts) for the Not Joined Portrait
+- EightPlayersNotJoinedPortraitTopOffset : add a top offset to crop the portrait to allow you to select the part what you want to see (like CYAN butts) for the Not Joined Portrait
 
-EightPlayersJoinedPortraitTopOffset: the same as above but for Joined Portrait
+- EightPlayersJoinedPortraitTopOffset: the same as above but for Joined Portrait
 
 Ie in your archerData.xml for your custom:
 `<EightPlayersNotJoinedPortraitTopOffset>10</EightPlayersNotJoinedPortraitTopOffset>`
