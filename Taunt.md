@@ -1,3 +1,14 @@
+This mod support Taunts, you can both use Taunts as a variant or enable it globally in the "Mods menu" inside "ArcherLoader by RedDude"
+
+* How to install a Taunt?
+Just put the Taunts Folders on a "CustomArchers" from your preference
+
+* How to create a taunt?
+To create a Taunt to the a base archer is recommended to use [PinkTaunt](https://discord.com/channels/248961953656078337/1109178080855064736/1110445039441678346) as reference. 
+
+and to Custom Archer, use Skeleton Archer by @All-Seeing#9253
+https://discord.com/channels/248961953656078337/1110725737461329950/1110739802929766473
+
 A Sample of a Taunt spriteData.xml:
 
 ```
