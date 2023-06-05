@@ -42,7 +42,7 @@ A Sample of a Taunt spriteData.xml:
 ```
 
 ## Taunt for Base Archers
-To create a taunt for an archer that comes to the game for normal/alt/secret, make as you are creating a custom Archer, but you don't need an archerData.xml. 
+To create a taunt for an archer that comes to the game for normal/alt/secret, make as you are creating a custom Archer, but you don't need an archerData.xml. You will need a 'atlas.png','atlas.xml' and a 'spriteData.xml'
 
 You will need to add the attributes `Category="taunt" For="PINK"` to the `<sprite_string>` where:
 
