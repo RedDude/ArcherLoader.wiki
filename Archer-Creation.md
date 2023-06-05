@@ -13,5 +13,4 @@ Select what you want to know more:
 * Wings
 * Particles
 * Layers
-* Tools for help creators
-  - Quick start the game in a specify archer, set teams command, set hats and heads and corpse a key away.
+* [Recommendations and Tips](https://github.com/RedDude/ArcherLoader/wiki/Recommendations-and-Tips)
