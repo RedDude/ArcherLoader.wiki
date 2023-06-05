@@ -9,8 +9,8 @@ Select what you want to know more:
 * [Skins](https://github.com/RedDude/ArcherLoader/wiki/Skins) - Press up and down for more skins for a specific archer
 * [Hair](https://github.com/RedDude/ArcherLoader/wiki/Hair) - White hair no more
 * [Taunts](https://github.com/RedDude/ArcherLoader/wiki/Taunt) - Variant or Global enabled, V key on Right stick down
-* Ghost
-* Wings
+* [Ghost](https://github.com/RedDude/ArcherLoader/wiki/Ghost)
+* [Wings](https://github.com/RedDude/ArcherLoader/wiki/Wings)
 * [Particles](https://github.com/RedDude/ArcherLoader/wiki/Particles)
 * Layers (coming soon)
 * [Recommendations and Tips](https://github.com/RedDude/ArcherLoader/wiki/Recommendations-and-Tips)
