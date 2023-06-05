@@ -1,5 +1,3 @@
-* TAUNTS
-
 A Sample of a Taunt spriteData.xml:
 
 ```
