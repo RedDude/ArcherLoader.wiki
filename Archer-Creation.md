@@ -7,7 +7,7 @@ Select what you want to know more:
 * Archers types and skins
 * [SFX and Victory songs](https://github.com/RedDude/ArcherLoader/wiki/Custom-SFX-and-Victory-song) - customs archers can have their special voice and song
 * Skins - Press up and down for more skins for a specific archer
-* Hair - White hair no more
+* [Hair](https://github.com/RedDude/ArcherLoader/wiki/Hair) - White hair no more
 * Taunts - Variant or Global enabled, V key on Right stick down
 * Ghost
 * Wings
