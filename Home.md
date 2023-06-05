@@ -11,6 +11,6 @@ Select what you want to know more:
 * [Taunts](https://github.com/RedDude/ArcherLoader/wiki/Taunt) - Variant or Global enabled, V key on Right stick down
 * Ghost
 * Wings
-* Particles
-* Layers
+* [Particles](https://github.com/RedDude/ArcherLoader/wiki/Particles)
+* Layers (coming soon)
 * [Recommendations and Tips](https://github.com/RedDude/ArcherLoader/wiki/Recommendations-and-Tips)
