@@ -70,11 +70,12 @@ No.
 
 * My taunt is too far or too close for the character
 use the follow elements to adjust
-`<OriginX></OriginX>
+```
+<OriginX></OriginX>
 <OriginY></OriginY>
 <Y></Y>
 <X></X>
-`
+```
 
 * Do I need all those animations and Textures?
 Yes, you need all the animations and textures, or it will fallback to the default taunt.
