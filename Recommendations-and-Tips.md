@@ -1,4 +1,4 @@
-* Do I need a short portrait for the 8 player version?
+## * Do I need a short portrait for the 8 player version?
 No, the mod will crop the image automatically.
 Still, the support two elements on Archer Data to handle the 8 player version:
 
