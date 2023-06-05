@@ -1,5 +1,5 @@
 To add hair to your custom  you need to add the tag
-` <Hair>True</Hair>` and 
+`<Hair>True</Hair>` and 
 `<HairInfo></HairInfo>` in your custom *archerData.xml*
 
 `<HairInfo>` support the following values (in side of it):
