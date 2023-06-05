@@ -10,11 +10,14 @@ Ie in your archerData.xml for your custom:
 `<EightPlayersNotJoinedPortraitTopOffset>10</EightPlayersNotJoinedPortraitTopOffset>`
 `<EightPlayersJoinedPortraitTopOffset>10</EightPlayersJoinedPortraitTopOffset>` 
 
+## Any tips and guide lines for the atlas?
+
+* You can use the Atlas Creator (From Terria) already full configured and use the other archers as base for you creation
+check it [here](https://discord.com/channels/248961953656078337/1111336010635292812)
 
 * I do suggest using Visual studio Code to replace all places where the character name is present
 for instance, if you character is named "badAssArcher"
 replace "madeline" to "badAssArcher" (please, mind the the camelCase [it start with a lower capital])
-
 
 * Keep the images at the power of 4,
 64x64
@@ -24,5 +27,3 @@ replace "madeline" to "badAssArcher" (please, mind the the camelCase [it start w
 
 * Leave the smallest transparency space possible.
 
-* You can use the Atlas Creator (From Terria) already full configured and use the other archers as base for you creation
-check it [here](https://discord.com/channels/248961953656078337/1111336010635292812)
