@@ -5,6 +5,7 @@ Also the commands using the
 the developer console in game (opening it pressing ' )
 
 SetTeams [red/blue/neutral], to set the team and refresh
+
 SetHat '1/2/3' to set hat and head
 
 you also can enable:
