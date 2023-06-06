@@ -57,4 +57,5 @@ ie in the sample above `<Ghost>template/ghost</Ghost>`. *Don't add as a child of
 * Can I have a ghost of any size?
 *NO*, currently Archer Loader only support ghosts with dimensions and animations the from base ghost 
 
-[GhostTemplate.zip](https://github.com/RedDude/ArcherLoader/files/11655252/GhostTemplate.zip)
+
+[GhostTemplate.zip](https://github.com/RedDude/ArcherLoader/files/11671176/GhostTemplate.zip)
