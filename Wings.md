@@ -47,4 +47,4 @@ ie in the sample above `<Wings>template/wings</Wings>`. *Don't add as a child of
 * Can I have a wings of any size?
 *NO*, currently Archer Loader only support wings with dimensions and animations the from base wings 
 
-[WingsTemplate.zip](https://github.com/RedDude/ArcherLoader/files/11655283/WingsTemplate.zip)
+[WingsTemplate.zip](https://github.com/RedDude/ArcherLoader/files/11671177/WingsTemplate.zip)
