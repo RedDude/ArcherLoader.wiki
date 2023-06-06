@@ -32,6 +32,8 @@ Just put the Wings Folder on a "CustomArchers" folder from your preference
 To create a Wings to the a base archer is recommended to use WingsTemplate as reference.
 You will need a 'atlas.png','atlas.xml' and a 'spriteData.xml'. You don't need an archerData.xml.
 
+[WingsTemplate.zip](https://github.com/RedDude/ArcherLoader/files/11671177/WingsTemplate.zip)
+
 ## For customs
 
 Just add the sprites atlas on your custom "atlas.xml' and the sprite data in the spriteData.xml
@@ -47,4 +49,3 @@ ie in the sample above `<Wings>template/wings</Wings>`. *Don't add as a child of
 * Can I have a wings of any size?
 *NO*, currently Archer Loader only support wings with dimensions and animations the from base wings 
 
-[WingsTemplate.zip](https://github.com/RedDude/ArcherLoader/files/11671177/WingsTemplate.zip)
