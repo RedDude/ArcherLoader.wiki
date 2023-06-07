@@ -11,7 +11,8 @@ When you put this tag, Archer Loader will look for the sounds inside the _SFX fo
 ```  (CustomArchers\Madaline\SFX\Alt\_{action}.wav) ```  *PLEASE MIND THE UNDERLINE*
 
 Alternately you can also use
-```  
+
+```xml
 <CustomSFX></CustomSFX> 
 ```   
 
@@ -25,17 +26,17 @@ so the files need to be named "MADELINE_{action}.wav"
 In case you want to use a different prefix, ie the case of "Badeline" alt
 you can use 
 
-```  
+```xml
 <CustomSFX>
    <Name>BADELINE</Name>
 </CustomSFX> 
 ```  
 
-so archer loader will ook for files be named "BADELINE_{action}.wav" 
+so archer loader will look for files be named "BADELINE_{action}.wav" 
 
 You can also put the files of the alt and secret archer in a inner folder inside SFX:
 
-```  
+```xml 
 <CustomSFX>
    <Name>Alt/BADELINE</Name>
 </CustomSFX> 
@@ -46,7 +47,7 @@ it will look for the "Alt" folder inside SFX and the the files need to be named 
 
 *You don't have to set ALL the sounds for the custom*. you can put a "Fallback" to use the sounds of another Archer. for instance: let say that you put only "MADALINE_READY_01.wav",  "MADALINE_READY_02.wav" in the SFX folder and wants to use all the other sounds of Purple.
 
-```  
+```xml
 <CustomSFX>
    <Fallback>PURPLE</Fallback>
 </CustomSFX>
@@ -54,7 +55,9 @@ it will look for the "Alt" folder inside SFX and the the files need to be named 
 
 This tag will do exactly that 
 if you want to use an alternative archer sounds just add a "_ALT" in the end. ie: 
-```<Fallback>PURPLE_ALT</Fallback> ```  
+```xml
+<Fallback>PURPLE_ALT</Fallback>
+```  
 
 All the available SFX actions:
 ```  
@@ -96,4 +99,4 @@ ie. you can have only one DUCK sound `{PREFIX}_DUCK.wav` or many (`{PREFIX}_DUCK
 ## Victory song
 For the custom Victory song, you have to have the tag `<CustomSFX></CustomSFX>` and have a "{PREFIX}_VICTORY.wav" inside SFX. the value at `<VictoryMusic>` will be used as a Fallback in case the character doesn't have a custom Victory song.
 
-ie `<VictoryMusic>CYAN</VictoryMusic>`, will play CYAN song in case the custom archers doesn't have Victory song ``
+ie ```xml<VictoryMusic>CYAN</VictoryMusic>```, will play CYAN song in case the custom archers doesn't have Victory song ``
