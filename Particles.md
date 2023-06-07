@@ -1,7 +1,23 @@
 In your custom archerData.xml
 
-You can have many <Particle> you want.
+you can have a single <Particle>
+or many <Particle> you want, but they need to be children of <Particles>
 
+```
+<Particle>
+</Particle>
+```
+
+or
+
+```
+<Particles>
+  <Particle>
+  </Particle>
+</Particles>
+```
+
+<details><summary><b>All particles properties</b></summary>
 ```
 <Particles>
   <Particle>
@@ -50,9 +66,9 @@ You can have many <Particle> you want.
   </Particle>
 </Particles>
 ```
+</details>
 
-
-![ambience](https://github.com/RedDude/ArcherLoader/assets/2887347/54d6d9f1-334f-407e-926a-85fe7bfb89cb)
+![ambience](https://github.com/RedDude/ArcherLoader/assets/2887347/9fd1810c-ee2d-4c6f-8afc-253a455ae347)
 <details><summary><b>Purple Ambience-like particle</b></summary>
 <Particle>
       <Source>ringParticle</Source>
