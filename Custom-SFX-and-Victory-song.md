@@ -1,7 +1,7 @@
 ## SFX
 To load custom SFX you need to add the tag in the archerData.xml:
 
-```  
+```xml
 <CustomSFX>
    <Name></Name>
 </CustomSFX> 
