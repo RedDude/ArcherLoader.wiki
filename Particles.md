@@ -18,6 +18,7 @@ or
 ```
 
 <details><summary><b>All particles properties</b></summary>
+
 ```
 <Particles>
   <Particle>
@@ -66,6 +67,7 @@ or
   </Particle>
 </Particles>
 ```
+
 </details>
 
 ![ambience](https://github.com/RedDude/ArcherLoader/assets/2887347/9fd1810c-ee2d-4c6f-8afc-253a455ae347)
