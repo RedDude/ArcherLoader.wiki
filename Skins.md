@@ -7,11 +7,15 @@ Skins works for Archers and AltArchers (not SecretsArchers, tho)
 To create a skin archer, it works like any other archer for archer loader, but instead of Archer/AltArcher/SecretArcher you name the XML element to "SkinArcher".
 To convert an archer to a skin, just in the archerData.xml replace the <Archer> or <AltArcher> or <SecretArcher>
 
-`<SkinArcher For="{THE_NAME_OF_THE_BASE_ARCHER_IN_CAPS}">`
+```xml
+<SkinArcher For="{THE_NAME_OF_THE_BASE_ARCHER_IN_CAPS}">
+```
 
 ie 
-`<SkinArcher For="PINK">`
-`<SkinArcher For="PINK_ALT"> `
+```xml
+<SkinArcher For="PINK">
+<SkinArcher For="PINK_ALT">
+```
 
 For is the name of the BASE archer
 
