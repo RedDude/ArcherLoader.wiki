@@ -22,8 +22,11 @@ Still, the support two elements on Archer Data to handle the 8 player version:
 - EightPlayersJoinedPortraitTopOffset: the same as above but for Joined Portrait
 
 Ie in your archerData.xml for your custom:
-`<EightPlayersNotJoinedPortraitTopOffset>10</EightPlayersNotJoinedPortraitTopOffset>`
-`<EightPlayersJoinedPortraitTopOffset>10</EightPlayersJoinedPortraitTopOffset>` 
+
+```xml
+<EightPlayersNotJoinedPortraitTopOffset>10</EightPlayersNotJoinedPortraitTopOffset>
+<EightPlayersJoinedPortraitTopOffset>10</EightPlayersJoinedPortraitTopOffset>
+```
 
 ## Any tips and guide lines for the atlas?
 
