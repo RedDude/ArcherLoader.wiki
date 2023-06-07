@@ -99,4 +99,4 @@ ie. you can have only one DUCK sound `{PREFIX}_DUCK.wav` or many (`{PREFIX}_DUCK
 ## Victory song
 For the custom Victory song, you have to have the tag `<CustomSFX></CustomSFX>` and have a "{PREFIX}_VICTORY.wav" inside SFX. the value at `<VictoryMusic>` will be used as a Fallback in case the character doesn't have a custom Victory song.
 
-ie ```xml<VictoryMusic>CYAN</VictoryMusic>```, will play CYAN song in case the custom archers doesn't have Victory song ``
+ie ```<VictoryMusic>CYAN</VictoryMusic>```, will play CYAN song in case the custom archers doesn't have Victory song ``
