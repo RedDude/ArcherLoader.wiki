@@ -72,6 +72,8 @@ or
 
 ![ambience](https://github.com/RedDude/ArcherLoader/assets/2887347/9fd1810c-ee2d-4c6f-8afc-253a455ae347)
 <details><summary><b>Purple Ambience-like particle</b></summary>
+
+```
 <Particle>
       <Source>ringParticle</Source>
       <Color>d07d9a</Color>
@@ -96,4 +98,6 @@ or
       <PositionRange x="7" y="6" />
       <DuckingOffset x="0" y="5" />
   </Particle> 
+```
+
 </details>
