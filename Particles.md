@@ -70,6 +70,8 @@ or
 
 </details>
 
+
+## Particle Samples
 ![ambience](https://github.com/RedDude/ArcherLoader/assets/2887347/9fd1810c-ee2d-4c6f-8afc-253a455ae347)
 <details><summary><b>Purple Ambience-like particle</b></summary>
 
