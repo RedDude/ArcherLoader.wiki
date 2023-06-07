@@ -7,7 +7,7 @@ You can have many <Particle> you want.
   <Particle>
     <Source></Source> [sprite from atlas]
     <Amount></Amount> [number]
-    <Acceleration="0" y="0" />
+    <Acceleration x="0" y="0" />
     <Position x="0" y="0" />
     <Color></Color> [hex color]
     <Color2></Color2> [hex color]
