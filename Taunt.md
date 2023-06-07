@@ -10,7 +10,7 @@ and to Custom Archer, use [Skeleton Archer by @All-Seeing#9253](https://discord.
 
 A Sample of a Taunt spriteData.xml:
 
-```
+```xml
 <SpriteData>
   <sprite_string id="taunt/pink" Category="taunt" For="PINK">
     <Texture>taunt/pink</Texture>
@@ -59,15 +59,19 @@ Then add a `<Taunt>` in the *archerData.xml* of your custom with the spriteData 
 ie in the sample above `<Taunt>taunt/pink</Taunt>`. *Don't add as a child of `<Sprite>`, <Taunt> should be outside, Like `<Corpse>` and all the others base elements.
 
 Also, you can have the taunt sound inside SFX folder from your custom, just
-```
+
+```xml
 <SFXLooped>SFX/taunt</SFXLooped>
 ```
 or
-```
+
+```xml
 <SFX>SFX/taunt</SFX>
 ```
+
 or
-```
+
+```xml
 <SFXVaried>SFX/taunt</SFXVaried>
 ```
 
@@ -78,7 +82,7 @@ No.
 
 * My taunt is too far or too close for the character
 use the follow elements to adjust
-```
+```xml
 <OriginX></OriginX>
 <OriginY></OriginY>
 <Y></Y>
@@ -92,7 +96,7 @@ Yes, you need all the animations and textures, or it will fallback to the defaul
 Doesn't matter, it will work in all the cases
 
 * Why not?:
-```
+```xml
 <NoHat>
   <Normal></Normal>
   <NoHat></NoHat>
@@ -103,7 +107,7 @@ Doesn't matter, it will work in all the cases
 It will work too
 
 *How about?:
-```
+```xml
 <Crown>
   <Normal></Normal>
   <Blue></Blue>
