@@ -34,7 +34,8 @@ To add hair to your custom  you need to add the tag
 `<WithHatOffsetx="2" y="1"/>` 
 
 A simple hair for sample:
-```    <Hair>True</Hair>
+```xml
+    <Hair>True</Hair>
     <HairInfo>
       <Links>5</Links>
       <Scale>2</Scale>
