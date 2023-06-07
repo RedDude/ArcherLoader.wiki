@@ -26,7 +26,7 @@ You can have many <Particle> you want.
     <Rotated></Rotated> [number]
     <RandomRotate></RandomRotate>
     <ScaleOut></ScaleOut> [number]
-    <PositionRangex="0" y="0" />
+    <PositionRange x="0" y="0" />
     <Interval></Interval> [number]
     <StartDelay></StartDelay> [number]
     <IsOnInvisible></IsOnInvisible> [bool]
