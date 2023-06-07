@@ -4,7 +4,7 @@ This mod support custom Ghosts for both base archers and custom Archers
 
 A Sample of a Ghost spriteData.xml:
 
-```
+```xml
 <SpriteData>
   <sprite_string id="templateGhost" For="RED" Category="ghost">
     <Texture>template/ghost</Texture>
