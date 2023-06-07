@@ -3,14 +3,14 @@ In your custom archerData.xml
 you can have a single <Particle>
 or many <Particle> you want, but they need to be children of <Particles>
 
-```
+```xml
 <Particle>
 </Particle>
 ```
 
 or
 
-```
+```xml
 <Particles>
   <Particle>
   </Particle>
@@ -19,7 +19,7 @@ or
 
 <details><summary><b>All particles properties</b></summary>
 
-```
+```xml
 <Particles>
   <Particle>
     <Source></Source> [sprite from atlas]
@@ -75,7 +75,7 @@ or
 ![ambience](https://github.com/RedDude/ArcherLoader/assets/2887347/9fd1810c-ee2d-4c6f-8afc-253a455ae347)
 <details><summary><b>Purple Ambience-like particle</b></summary>
 
-```
+```xml
 <Particle>
       <Source>ringParticle</Source>
       <Color>d07d9a</Color>
