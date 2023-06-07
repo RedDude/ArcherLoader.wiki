@@ -2,7 +2,7 @@ This mod support custom Wings for both base archers and custom Archers
 
 A Sample of a Wings spriteData.xml:
 
-```
+```xml
 <SpriteData>
   <sprite_string id="templateWings" For="RED" Category="wings">
     <Texture>template/wings</Texture>
