@@ -4,8 +4,9 @@ An archer can have many appearances. During selection just press up or down to s
 Skins works for Archers and AltArchers (not SecretsArchers, tho)
 
 ## Skin for Base Archers
-To create a skin archer, it works like any other archer for archer loader, but instead of Archer/AltArcher/SecretArcher you name the XML element to "SkinArcher".
-To convert an archer to a skin, just in the archerData.xml replace the <Archer> or <AltArcher> or <SecretArcher>
+To create a skin archer, it works like any other archer for archer loader, but instead of using <Archer>,<AltArcher> or <SecretArcher> you name the XML element to <SkinArcher>.
+
+To convert an archer to a skin, just in the archerData.xml replace the <Archer>, <AltArcher>, <SecretArcher> for <SkinArcher> and add the 'For=""' attribute
 
 ```xml
 <SkinArcher For="{THE_NAME_OF_THE_BASE_ARCHER_IN_CAPS}">
@@ -20,6 +21,10 @@ ie
 For is the name of the BASE archer
 
 ## Skin for Customs Archers
-in v0.10.0,
-I not sure if it support skins for custom archers yet. I did not found time to actually support it yet
+
+Skins for custom are exactly the same than for base archers.
+But you can omit 'For=""' attribute in case the skin is defined in the same archerData.xml
+
+Any version bellow v1.1.0 doesn't support skins for custom.
+
 
