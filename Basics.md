@@ -5,7 +5,7 @@ All the base archers are already extracted with all necessary files
 
 Check this resources and a video how to use them [here](https://discord.com/channels/248961953656078337/1111336010635292812)
 
-The zip in this post contains all the base archers (including Alts and Secret) slipped into pieces. All the sprites, archerData, spriteData separated into files. And all files necessary to create an (the _atlas.png, atlas.xml, archerData.xml, spriteData.xml_)
+The zip in this post contains all the base archers (including Alts and Secret) slipped into pieces. All the sprites, archerData, spriteData separated into files. And all files necessary to create an archer (the _atlas.png, atlas.xml, archerData.xml, spriteData.xml_)
 
 Also, an already configured Atlas Creator (created by Terria) to easy create atlas for Archer Loader. 
 This Atlas Creator is localized at `'CreateAtlas'` in the zip.
