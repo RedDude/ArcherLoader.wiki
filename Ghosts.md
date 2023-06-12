@@ -55,11 +55,13 @@ ie. in the sample above `<Ghost>template/ghost</Ghost>`. *Don't add as a child o
 <GhostColor> is also supported and should be a hex color (without the #)
 
 ## For customs without editing the main Atlas
+
 You can have a ghost spriteData for a custom archer, in case you want to add a ghost for a custom that you didn't created.
 Just to the same as it was a base archer.
 
 ## FAQ
 
 * Can I have a ghost of any size?
+
 *NO*, currently Archer Loader only support ghosts with dimensions and animations the from base ghost 
 
