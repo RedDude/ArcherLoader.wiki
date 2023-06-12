@@ -7,9 +7,11 @@ Also Ghosts supported optional a <Color></Color> element to force a color for th
 ## For Base Archers
 
 * How to install a custom Ghosts for base archers?
+
 Just put the Ghost Folder on a "CustomArchers" folder from your preference
 
 * How to create a Ghost? 
+
 To create a Ghost to the a base archer is recommended to use GhostTemplate as reference.
 You will need a 'atlas.png','atlas.xml' and a 'spriteData.xml'. You don't need an archerData.xml.
 
