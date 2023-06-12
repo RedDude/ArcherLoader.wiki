@@ -1,5 +1,3 @@
-# Ghosts
-
 This mod support custom Ghosts for both base archers and custom Archers
 
 The ghost atlas is recommended to be colored white to support recoloring. 
