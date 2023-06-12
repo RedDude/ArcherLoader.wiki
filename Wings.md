@@ -51,5 +51,6 @@ Just to the same as it was a base archer.
 ## FAQ
 
 * Can I have a wings of any size?
+
 *NO*, currently Archer Loader only support wings with dimensions and animations the from base wings 
 
