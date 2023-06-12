@@ -2,6 +2,19 @@
 
 This mod support custom Ghosts for both base archers and custom Archers
 
+The ghost atlas is recommended to be colored white to support recoloring. 
+Also Ghosts supported optional a <Color></Color> element to force a color for the ghost. should be a hex color (without the #)
+## For Base Archers
+
+* How to install a custom Ghosts for base archers?
+Just put the Ghost Folder on a "CustomArchers" folder from your preference
+
+* How to create a Ghost? 
+To create a Ghost to the a base archer is recommended to use GhostTemplate as reference.
+You will need a 'atlas.png','atlas.xml' and a 'spriteData.xml'. You don't need an archerData.xml.
+
+[GhostTemplate.zip](https://github.com/RedDude/ArcherLoader/files/11671176/GhostTemplate.zip)
+
 A Sample of a Ghost spriteData.xml:
 
 ```xml
@@ -27,32 +40,21 @@ A Sample of a Ghost spriteData.xml:
 </SpriteData>
 ```
 
-**You obviously should not use the id="templateGhost" or 'template/ghost'**
-
-The ghost atlas is recommended to be colored white to support recoloring. 
-Also Ghosts supported optional a <Color></Color> element to force a color for the ghost. should be a hex color (without the #)
-## For Base Archers
-
-* How to install a custom Ghosts for base archers?
-Just put the Ghost Folder on a "CustomArchers" folder from your preference
-
-* How to create a Ghost? 
-To create a Ghost to the a base archer is recommended to use GhostTemplate as reference.
-You will need a 'atlas.png','atlas.xml' and a 'spriteData.xml'. You don't need an archerData.xml.
-
-[GhostTemplate.zip](https://github.com/RedDude/ArcherLoader/files/11671176/GhostTemplate.zip)
+**You obviously should not use the id="templateGhost" or 'template/ghost', also avoid using the same id for the sprite id and the subtexture id**
 
 ## For customs
 
-Just add the sprites atlas on your custom "atlas.xml' and the sprite data in the spriteData.xml
+Just add the sprites atlas on your custom "atlas.xml' and you *don't* need the sprite data while.
 
-You should not put `Category="ghost" For="" in the spriteData (if you use "For" there is a chance to not work for the custom or replace the archer referred in the for). 
+Add a `<Ghost>` in the *archerData.xml* of your custom with the *SubTexture Id* contain the ghost.
 
-Then add a `<Ghost>` in the *archerData.xml* of your custom with the spriteData Id contain the ghost.
-
-ie in the sample above `<Ghost>template/ghost</Ghost>`. *Don't add as a child of `<Sprite>`, <Ghost> should be outside, Like `<Corpse>` and all the others base elements.
+ie. in the sample above `<Ghost>template/ghost</Ghost>`. *Don't add as a child of `<Sprite>`, <Ghost> should be outside, Like `<Corpse>` and all the others base elements.
 
 <GhostColor> is also supported and should be a hex color (without the #)
+
+## For customs without editing the main Atlas
+You can have a ghost spriteData for a custom archer, in case you want to add a ghost for a custom that you didn't created.
+Just to the same as it was a base archer.
 
 ## FAQ
 
