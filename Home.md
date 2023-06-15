@@ -12,5 +12,6 @@ Select what you want to know more:
 * [Ghosts](https://github.com/RedDude/ArcherLoader/wiki/Ghosts)
 * [Wings](https://github.com/RedDude/ArcherLoader/wiki/Wings)
 * [Particles](https://github.com/RedDude/ArcherLoader/wiki/Particles)
-* Layers (coming soon)
+* [Layers](https://github.com/RedDude/ArcherLoader/wiki/Layers)
+* [PortraitLayers](https://github.com/RedDude/ArcherLoader/wiki/PortraitLayers)
 * [Recommendations and Tips](https://github.com/RedDude/ArcherLoader/wiki/Recommendations-and-Tips)
