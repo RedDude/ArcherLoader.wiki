@@ -19,7 +19,9 @@ In that case your folder will have the following files: _archerData.xml, atlas.p
 
 ## ArcherData.xml Tags Reference
 
-<details><summary><b>All tags reference (Currently borrowed from [Angeblow](https://steamcommunity.com/id/Angebl0w) [guide](https://steamcommunity.com/sharedfiles/filedetails/?id=486713524) with a few modifications</b></summary>
+<details><summary><b>All tags reference </b></summary>
+
+(Currently borrowed from [Angeblow](https://steamcommunity.com/id/Angebl0w) [guide](https://steamcommunity.com/sharedfiles/filedetails/?id=486713524) with a few modifications)
 
 <Name0> : The first name for the character
 <Name1> : The second name for the character
