@@ -46,6 +46,7 @@ or
     <PositionRange x="0" y="0" />
     <Interval></Interval> [number]
     <StartDelay></StartDelay> [number]
+    <Foreground></Foreground> [bool]
     <IsOnInvisible></IsOnInvisible> [bool]
     <IsOnGround></IsOnGround> [bool]
     <IsOnAir></IsOnAir> [bool]
