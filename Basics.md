@@ -23,29 +23,29 @@ In that case your folder will have the following files: _archerData.xml, atlas.p
 
 (Currently borrowed from [Angeblow](https://steamcommunity.com/id/Angebl0w) [guide](https://steamcommunity.com/sharedfiles/filedetails/?id=486713524) with a few modifications)
 
-<Name0> : The first name for the character
+Name0 : The first name for the character
 
-<Name1> : The second name for the character
+Name1 : The second name for the character
 
-<ColorA> : Controls the colour of the lettering of the name, the border when the character is selected, the "name" of the gamepad setup, the colour of the character on the pie chart, some particles, etc.
+ColorA : Controls the colour of the lettering of the name, the border when the character is selected, the "name" of the gamepad setup, the colour of the character on the pie chart, some particles, etc.
 
-<ColorB> : Controls the colour of the "Swap Skin button", the "selected name" for the gamepad, the fletchings, the character's ghost, etc.
+ColorB : Controls the colour of the "Swap Skin button", the "selected name" for the gamepad, the fletchings, the character's ghost, etc.
 
-<LightbarColor> : DS4 support
+LightbarColor : DS4 support
 
-<Aimer> : Tag sets the colour and the type of aimer the character uses. The colour and type of aimer is actually a set thing, so you might have to work around it somehow or edit some in!
+Aimer : Tag sets the colour and the type of aimer the character uses. The colour and type of aimer is actually a set thing, so you might have to work around it somehow or edit some in!
 
-<Hair> : Set True for hair, used together with <HairInfo>
+Hair : Set True for hair, used together with <HairInfo>
 
-<SFX> : The sound effects obviously. A index from the archer sfx, use <CustomSFX><Fallback></Fallback><CustomSFX> is recommended because it allow you to use the archer name (ie 'RED') instead of a index
+SFX : The sound effects obviously. A index from the archer sfx, use <CustomSFX><Fallback></Fallback><CustomSFX> is recommended because it allow you to use the archer name (ie 'RED') instead of a index
 
-<Corpse> : the dead body sprite. 
+Corpse : the dead body sprite. 
 
-<PurpleParticles> : Value for the purple archer's aura!
+PurpleParticles : Value for the purple archer's aura!
 
-<VictoryMusic> : Name of the base archer victoryMusic, for custom use <CustomSFX> and a wav file named "Victory" instead
+VictoryMusic : Name of the base archer victoryMusic, for custom use <CustomSFX> and a wav file named "Victory" instead
 
-<Gender> : Probably has to do with "Comeback King/Queen/Whatever the puppet would like to be idetified as." ;)
+Gender : Probably has to do with "Comeback King/Queen/Whatever the puppet would like to be idetified as." ;)
 
 <Body> : The character's body sprite set. Refer to the Atlas and use the subTexture id
 
