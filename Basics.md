@@ -24,38 +24,61 @@ In that case your folder will have the following files: _archerData.xml, atlas.p
 (Currently borrowed from [Angeblow](https://steamcommunity.com/id/Angebl0w) [guide](https://steamcommunity.com/sharedfiles/filedetails/?id=486713524) with a few modifications)
 
 <Name0> : The first name for the character
+
 <Name1> : The second name for the character
+
 <ColorA> : Controls the colour of the lettering of the name, the border when the character is selected, the "name" of the gamepad setup, the colour of the character on the pie chart, some particles, etc.
+
 <ColorB> : Controls the colour of the "Swap Skin button", the "selected name" for the gamepad, the fletchings, the character's ghost, etc.
+
 <LightbarColor> : DS4 support
+
 <Aimer> : Tag sets the colour and the type of aimer the character uses. The colour and type of aimer is actually a set thing, so you might have to work around it somehow or edit some in!
+
 <Hair> : Set True for hair, used together with <HairInfo>
+
 <SFX> : The sound effects obviously. A index from the archer sfx, use <CustomSFX><Fallback></Fallback><CustomSFX> is recommended because it allow you to use the archer name (ie 'RED') instead of a index
+
 <Corpse> : the dead body sprite. 
+
 <PurpleParticles> : Value for the purple archer's aura!
+
 <VictoryMusic> : Name of the base archer victoryMusic, for custom use <CustomSFX> and a wav file named "Victory" instead
+
 <Gender> : Probably has to do with "Comeback King/Queen/Whatever the puppet would like to be idetified as." ;)
 
 <Body> : The character's body sprite set. Refer to the Atlas and use the subTexture id
+
 <HeadNormal> : The head with the hat on. You can mix and match heads and bodies. Use the subTexture id
+
 <HeadNoHat> : Head when hat is off. Use the subTexture id
+
 <HeadCrown> : Head when using a Crown. Use the subTexture id
+
 <Bow> : The bow the character uses. Use the subTexture id
 
 <Material> : How the hat moves when it gets shot off. subTexture id
+
 <Normal> : The Normal hat. subTexture id
+
 <Blue> : The hat if the character is on blue team. subTexture id
+
 <Red> : Red team always wins. subTexture id
 
 <NotJoined> : The character's portrait when not selected, but hovered. subTexture id
+
 <Joined> : Same, but when you have the character selected. subTexture id
+
 <Win> : The little win picture. subTexture id 
+
 <Lose> : The picture for lose. subTexture id
 
 <Menu> : Gem selected for the menu. string spriteData id
+
 <Gameplay> : Gameplay gem. int spriteData id
 
 <Offset> : Where the breathing starts. 
+
 <DuckingOffset> : Same, but for ducking.
 
 </details>
