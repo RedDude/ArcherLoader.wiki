@@ -18,6 +18,12 @@
 ```
 </details>
 
+## Sample
+
+For a working sample of PortraitLayers, use the following this sample:
+
+https://github.com/RedDude/ArcherLoader/wiki/Layers#color-layer-sample
+
 ## For customs
 
 In your custom archerData.xml
