@@ -23,6 +23,7 @@ In that case your folder will have the following files: _archerData.xml, atlas.p
 
 (Currently borrowed from [Angeblow](https://steamcommunity.com/id/Angebl0w) [guide](https://steamcommunity.com/sharedfiles/filedetails/?id=486713524) with a few modifications)
 
+```xml
 **<Name0>** : The first name for the character
 
 **<Name1>** : The second name for the character
@@ -80,7 +81,7 @@ In that case your folder will have the following files: _archerData.xml, atlas.p
 **<Offset>** : Where the breathing starts. 
 
 **<DuckingOffset>** : Same, but for ducking.
-
+```
 </details>
 
 ## HeadYOrigins by Challengin' Chuck
