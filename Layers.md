@@ -1,8 +1,6 @@
 <details><summary><b>All Layer properties</b></summary>
 
 ```xml
-<AttachTo>body</AttachTo>
-
 <Layers>
   <Layer>
     <AttachTo>body</AttachTo> <!-- body/head/bow/corpse -->
