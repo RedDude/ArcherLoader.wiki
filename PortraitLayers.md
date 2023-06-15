@@ -1,5 +1,5 @@
-## Tags Referece
-<details><summary><b>All Layer properties</b></summary>
+## Tags Reference
+<details><summary><b>All PortraitLayers properties</b></summary>
 
 ```xml
 <PortraitLayers>
