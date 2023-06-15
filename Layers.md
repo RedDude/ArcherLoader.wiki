@@ -10,23 +10,21 @@
     <IsTeamColor>True</IsTeamColor>  <!-- boolean, will use the Team color on the layer -->
     <IsColorA></IsColorA>  <!-- boolean, will use the archer colorA on the layer -->
     <IsColorB></IsColorB>  <!-- boolean, will use the archer colorB on the layer -->
-    <IsHat></IsHat>
-    <IsNotHat></IsNotHat>
-    <IsCrown></IsCrown>
-    <Acceleration x="0" y="0" />
+    <IsHat></IsHat>  <!-- boolean  -->
+    <IsNotHat></IsNotHat>  <!-- boolean  -->
+    <IsCrown></IsCrown> <!-- boolean  -->
     <Position x="0" y="0" />
-    <IsOnInvisible></IsOnInvisible> [bool]
-    <IsOnGround></IsOnGround> [bool]
-    <IsOnAir></IsOnAir> [bool]
-    <IsAiming></IsAiming> [bool]
-    <IsNeutral></IsNeutral> [bool]
-    <IsTeamBlue></IsTeamBlue> [bool]
-    <IsTeamRed></IsTeamRed> [bool]
-    <IsDucking></IsDucking> [bool]
-    <IsDodging></IsDodging> [bool]
-    <IsLedgeGrab></IsLedgeGrab> [bool]
-    <IsNormal></IsNormal> [bool]
-    <IsDying></IsDying> [bool]
+    <IsOnInvisible></IsOnInvisible> <!-- boolean  -->
+    <IsOnGround></IsOnGround> <!-- boolean  -->
+    <IsOnAir></IsOnAir> <!-- boolean  -->
+    <IsAiming></IsAiming> <!-- boolean  -->
+    <IsNeutral></IsNeutral> <!-- boolean  -->
+    <IsTeamBlue></IsTeamBlue> <!-- boolean  -->
+    <IsTeamRed></IsTeamRed> <!-- boolean  -->
+    <IsDucking></IsDucking> <!-- boolean  -->
+    <IsDodging></IsDodging> <!-- boolean  -->
+    <IsNormal></IsNormal> <!-- boolean  -->
+    <IsDying></IsDying> <!-- boolean  -->
   </Layer>
 </Layers>
 ```
