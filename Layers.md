@@ -67,3 +67,7 @@ where For="" attribute is the name of the Archer. ie For="PINK", For="PINK_ALT",
   </Layers>
 </sprite_string>
 ```
+
+## Color Layer Sample
+[RedArcherColorLayer 0-0-1.zip](https://github.com/RedDude/ArcherLoader/files/11751659/RedArcherColorLayer.0-0-1.zip)
+
