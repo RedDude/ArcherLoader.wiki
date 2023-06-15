@@ -31,7 +31,7 @@
   </Layer>
 </Layers>
 ```
-
+</details>
 ## For customs
 
 In your custom archerData.xml
