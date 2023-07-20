@@ -31,7 +31,7 @@ To add hair to your custom  you need to add the tag
 *VisibleWithHat* When False, the hair will not show while using a Hat. `<VisibleWithHat>True/False</VisibleWithHat>` (dafault: True)
 
 *WithHatOffset* : Same as X and Y, but happens when you character has the Hat on . ie  
-`<WithHatOffsetx="2" y="1"/>` 
+`<WithHatOffset x="2" y="1"/>` 
 
 A simple hair for sample:
 ```xml
