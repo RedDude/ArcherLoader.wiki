@@ -8,7 +8,7 @@ To load custom SFX you need to add the tag in the archerData.xml:
 ```  
 
 When you put this tag, Archer Loader will look for the sounds inside the _SFX folder_ from your custom archer folder
-```  (CustomArchers\Madaline\SFX\Alt\_{action}.wav) ```  *PLEASE MIND THE UNDERLINE*
+```ie:  (CustomArchers\Madaline\SFX\_{action}.wav) ```  *PLEASE MIND THE UNDERLINE*
 
 Alternately you can also use
 
