@@ -80,28 +80,28 @@ or
 
 ```xml
 <Particle>
-      <Source>ringParticle</Source>
-      <Color>d07d9a</Color>
-      <Color2>cc4584</Color2>
-      <ColorSwitch>6</ColorSwitch>
-      <ColorSwitchLoop>False</ColorSwitchLoop>
-      <Acceleration x="0" y="0"/>
-      <Speed>0</Speed>
-      <SpeedRange>0</SpeedRange>
-      <SpeedMultiplier>0.95</SpeedMultiplier>
-      <Direction>-1.57079637</Direction>
-      <DirectionRange>1.57079637</DirectionRange>
-      <Life>20</Life>
-      <LifeRange>4</LifeRange>
-      <Size>0.5</Size>
-      <SizeRange>0.375</SizeRange>
-      <ScaleOut>True</ScaleOut>
-      <Rotated>True</Rotated>
-      <RandomRotate>False</RandomRotate>
-      <Interval>5</Interval>
-      <StartDelay>10</StartDelay>
-      <PositionRange x="7" y="6" />
-      <DuckingOffset x="0" y="5" />
+    <Source>ringParticle</Source>
+    <Color>d07d9a</Color>
+    <Color2>cc4584</Color2>
+    <ColorSwitch>6</ColorSwitch>
+    <ColorSwitchLoop>False</ColorSwitchLoop>
+    <Acceleration x="0" y="0"/>
+    <Speed>0</Speed>
+    <SpeedRange>0</SpeedRange>
+    <SpeedMultiplier>0.95</SpeedMultiplier>
+    <Direction>-1.57079637</Direction>
+    <DirectionRange>1.57079637</DirectionRange>
+    <Life>20</Life>
+    <LifeRange>4</LifeRange>
+    <Size>0.5</Size>
+    <SizeRange>0.375</SizeRange>
+    <ScaleOut>True</ScaleOut>
+    <Rotated>True</Rotated>
+    <RandomRotate>False</RandomRotate>
+    <Interval>5</Interval>
+    <StartDelay>10</StartDelay>
+    <PositionRange x="7" y="6" />
+    <DuckingOffset x="0" y="5" />
   </Particle> 
 ```
 
