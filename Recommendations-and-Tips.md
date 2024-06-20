@@ -34,7 +34,7 @@ Ie in your archerData.xml for your custom:
 check it [here](https://discord.com/channels/248961953656078337/1111336010635292812)
 
 * I do suggest using Visual studio Code to replace all places where the character name is present
-for instance, if you character is named "badAssArcher"
+for instance: if you character is named "badAssArcher",
 replace "madeline" to "badAssArcher" (please, mind the the camelCase [it start with a lower capital])
 
 * Keep the images at the power of 4,
